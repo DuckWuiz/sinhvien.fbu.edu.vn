@@ -280,6 +280,8 @@ document.addEventListener("DOMContentLoaded", function() {
           list.push({ title: 'Tài chính quốc tế' });
           list.push({ title: 'Tiếng Anh 3' });
           list.push({ title: 'Toán cao cấp' });
+        } else if (dayIndex === 6) {
+          list.push({ title: 'Tài chính doanh nghiệp 2' });
         }
         return list;
       }
